@@ -13,30 +13,30 @@
     10
   ],
   "boardSize": 25,
-  "totalWagered": 5658.6,
-  "playerCount": 16,
-  "cacheUpdatedAt": "2026-12-03 23:29:01",
-  "updatedAt": "2026-12-03T23:29:01.938Z",
+  "totalWagered": 6475.88,
+  "playerCount": 17,
+  "cacheUpdatedAt": "2026-12-04 11:29:40",
+  "updatedAt": "2026-12-04T11:29:40.139Z",
   "entries": [
     {
       "rank": 1,
       "masked": "so******cy",
       "hash": "4bddaceb1ca5c8dd",
-      "wagered": 2288.55,
+      "wagered": 3036.91,
       "prize": 25
     },
     {
       "rank": 2,
       "masked": "So****88",
       "hash": "b92653a9435d75ef",
-      "wagered": 1749.41,
+      "wagered": 1763.71,
       "prize": 15
     },
     {
       "rank": 3,
       "masked": "Li******it",
       "hash": "74058b7fd44f6214",
-      "wagered": 447.84,
+      "wagered": 448.15,
       "prize": 10
     },
     {
@@ -57,21 +57,21 @@
       "rank": 6,
       "masked": "li***********en",
       "hash": "8dd8791ca8a075e6",
-      "wagered": 230.35,
+      "wagered": 260.6,
       "prize": 0
     },
     {
       "rank": 7,
-      "masked": "Ef*********at",
-      "hash": "b9b237171b5e37f7",
-      "wagered": 128.96,
+      "masked": "LI******99",
+      "hash": "57bfb53387c64bd6",
+      "wagered": 130.47,
       "prize": 0
     },
     {
       "rank": 8,
-      "masked": "LI******99",
-      "hash": "57bfb53387c64bd6",
-      "wagered": 113.47,
+      "masked": "Ef*********at",
+      "hash": "b9b237171b5e37f7",
+      "wagered": 128.96,
       "prize": 0
     },
     {
@@ -111,20 +111,27 @@
     },
     {
       "rank": 14,
+      "masked": "la****98",
+      "hash": "6294041c75540eb1",
+      "wagered": 7.07,
+      "prize": 0
+    },
+    {
+      "rank": 15,
       "masked": "Fr*********no",
       "hash": "d9b63c9fa66b4302",
       "wagered": 0.55,
       "prize": 0
     },
     {
-      "rank": 15,
+      "rank": 16,
       "masked": "W**g",
       "hash": "9ec6887958387231",
       "wagered": 0.19,
       "prize": 0
     },
     {
-      "rank": 16,
+      "rank": 17,
       "masked": "Ho*******Ex",
       "hash": "1d07efc4c3cab3db",
       "wagered": 0.01,
